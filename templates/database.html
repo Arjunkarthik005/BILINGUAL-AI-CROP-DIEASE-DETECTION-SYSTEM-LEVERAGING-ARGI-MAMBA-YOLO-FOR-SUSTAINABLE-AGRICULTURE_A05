@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Viewer | AgriCare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .db-section {
+            background: var(--glass);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .db-section h2 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .db-count {
+            background: var(--primary);
+            color: #000;
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .db-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .db-table th {
+            text-align: left;
+            padding: 0.8rem;
+            background: rgba(0, 255, 136, 0.1);
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .db-table td {
+            padding: 0.8rem;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-muted);
+            max-width: 300px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .db-table tr:hover td {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .json-view {
+            background: #0a0a0a;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+            overflow-x: auto;
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: #888;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .tab-btns {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btns button {
+            padding: 0.6rem 1.2rem;
+            background: var(--glass);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: #fff;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-btns button:hover,
+        .tab-btns button.active {
+            background: var(--primary);
+            color: #000;
+            border-color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">🌿 AgriCare</div>
+        <div class="nav-links">
+            <a href="/dashboard" class="nav-link">Analyze</a>
+            <a href="/history" class="nav-link">History</a>
+            <a href="/orders" class="nav-link">Orders</a>
+            <a href="/database" class="nav-link active">Database</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <a href="/logout" class="btn btn-danger">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container" style="padding-top: 6rem;">
+        <div class="page-header">
+            <h1>🗄️ Database Viewer</h1>
+            <p>View all stored data</p>
+        </div>
+
+        <div class="tab-btns">
+            <button class="active" onclick="showSection('users')">👤 Users</button>
+            <button onclick="showSection('orders')">📦 Orders</button>
+            <button onclick="showSection('history')">📜 History</button>
+            <button onclick="showSection('feedback')">⭐ Feedback</button>
+        </div>
+
+        <div id="users-section" class="db-section">
+            <h2>👤 Users <span class="db-count" id="users-count">0</span></h2>
+            <table class="db-table">
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>Password</th>
+                    </tr>
+                </thead>
+                <tbody id="users-table"></tbody>
+            </table>
+        </div>
+
+        <div id="orders-section" class="db-section" style="display: none;">
+            <h2>📦 Orders <span class="db-count" id="orders-count">0</span></h2>
+            <table class="db-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Disease</th>
+                        <th>Total</th>
+                        <th>Payment</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="orders-table"></tbody>
+            </table>
+        </div>
+
+        <div id="history-section" class="db-section" style="display: none;">
+            <h2>📜 Analysis History <span class="db-count" id="history-count">0</span></h2>
+            <table class="db-table">
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Disease</th>
+                        <th>Confidence</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="history-table"></tbody>
+            </table>
+        </div>
+
+        <div id="feedback-section" class="db-section" style="display: none;">
+            <h2>⭐ Feedback <span class="db-count" id="feedback-count">0</span></h2>
+            <table class="db-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Order</th>
+                        <th>Rating</th>
+                        <th>Quality</th>
+                        <th>Comments</th>
+                        <th>User</th>
+                    </tr>
+                </thead>
+                <tbody id="feedback-table"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        function showSection(section) {
+            document.querySelectorAll('.db-section').forEach(s => s.style.display = 'none');
+            document.getElementById(section + '-section').style.display = 'block';
+            document.querySelectorAll('.tab-btns button').forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        async function loadData() {
+            const res = await fetch('/api/database');
+            const data = await res.json();
+
+            document.getElementById('users-count').innerText = Object.keys(data.users).length;
+            document.getElementById('users-table').innerHTML = Object.entries(data.users)
+                .map(([u, p]) => `<tr><td>${u}</td><td>${p}</td></tr>`).join('') || '<tr><td colspan="2">No users</td></tr>';
+
+            document.getElementById('orders-count').innerText = data.orders.length;
+            document.getElementById('orders-table').innerHTML = data.orders
+                .map(o => `<tr>
+                    <td>${o.id}</td>
+                    <td>${o.customer?.name || '-'}</td>
+                    <td>${o.disease}</td>
+                    <td>${o.total}</td>
+                    <td>${o.payment}</td>
+                    <td>${new Date(o.timestamp).toLocaleDateString()}</td>
+                </tr>`).join('') || '<tr><td colspan="6">No orders</td></tr>';
+
+            document.getElementById('history-count').innerText = data.history.length;
+            document.getElementById('history-table').innerHTML = data.history
+                .map(h => `<tr>
+                    <td>${h.user || '-'}</td>
+                    <td>${h.disease_name}</td>
+                    <td>${h.confidence}%</td>
+                    <td>${new Date(h.timestamp).toLocaleDateString()}</td>
+                </tr>`).join('') || '<tr><td colspan="4">No history</td></tr>';
+
+            document.getElementById('feedback-count').innerText = data.feedback.length;
+            document.getElementById('feedback-table').innerHTML = data.feedback
+                .map(f => `<tr>
+                    <td>${f.id}</td>
+                    <td>${f.order_id}</td>
+                    <td>${'⭐'.repeat(f.rating)}</td>
+                    <td>${f.detection_quality}</td>
+                    <td>${f.comments || '-'}</td>
+                    <td>${f.user || '-'}</td>
+                </tr>`).join('') || '<tr><td colspan="6">No feedback</td></tr>';
+        }
+
+        loadData();
+    </script>
+</body>
+
+</html>

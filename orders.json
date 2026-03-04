@@ -1,0 +1,127 @@
+[
+  {
+    "id": "ORD1765988373607",
+    "disease": "Rice Blast",
+    "remedies": [
+      "Plant resistant rice varieties.",
+      "Apply appropriate fungicides (e.g., tricyclazole, azoxystrobin, trifloxystrobin) preventatively or upon early symptom detection.",
+      "Manage nitrogen fertilizer application to avoid excessive levels, which can increase susceptibility.",
+      "Remove and destroy infected plant debris to reduce inoculum sources.",
+      "Optimize water management and planting density to reduce leaf wetness and improve air circulation."
+    ],
+    "customer": {
+      "name": "test",
+      "phone": "1234567890",
+      "email": "asdfg@ash.con",
+      "address": "SADF",
+      "pincode": "1234"
+    },
+    "payment": "upi",
+    "subtotal": "\u20b91250",
+    "tax": "\u20b9225",
+    "total": "\u20b91525",
+    "status": "confirmed",
+    "timestamp": "2025-12-17T16:19:33.607Z",
+    "user": "test"
+  },
+  {
+    "id": "ORD1765993394749",
+    "disease": "Rice Blast",
+    "remedies": [
+      "Plant resistant rice varieties.",
+      "Optimize nitrogen fertilizer application; avoid excessive nitrogen that can promote disease.",
+      "Manage water levels to avoid prolonged periods of leaf wetness.",
+      "Apply appropriate fungicides (e.g., tricyclazole, azoxystrobin, strobilurins) as per local agricultural guidelines and disease severity.",
+      "Remove and destroy infected plant debris after harvest to reduce fungal inoculum."
+    ],
+    "customer": {
+      "name": "test",
+      "phone": "1234567890",
+      "email": "asdfg@ash.con",
+      "address": "as",
+      "pincode": "123"
+    },
+    "payment": "upi",
+    "subtotal": "\u20b91250",
+    "tax": "\u20b9225",
+    "total": "\u20b91525",
+    "status": "confirmed",
+    "timestamp": "2025-12-17T17:43:14.749Z",
+    "user": "test"
+  },
+  {
+    "id": "ORD1766158919325",
+    "disease": "\u0ba4\u0bc1\u0bb3\u0bc8 \u0b87\u0bb2\u0bc8 \u0ba8\u0bcb\u0baf\u0bcd",
+    "remedies": [
+      "\u0baa\u0bbe\u0ba4\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0b87\u0bb2\u0bc8\u0b95\u0bb3\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0ba4\u0bbe\u0bb5\u0bb0 \u0baa\u0bbe\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b89\u0b9f\u0ba9\u0b9f\u0bbf\u0baf\u0bbe\u0b95 \u0b85\u0b95\u0bb1\u0bcd\u0bb1\u0bbf \u0b85\u0baa\u0bcd\u0baa\u0bc1\u0bb1\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd.",
+      "\u0ba4\u0bbe\u0bb5\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b87\u0b9f\u0bc8\u0baf\u0bc7 \u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bbe\u0ba9 \u0b87\u0b9f\u0bc8\u0bb5\u0bc6\u0bb3\u0bbf \u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1 \u0b95\u0bbe\u0bb1\u0bcd\u0bb1\u0bcb\u0b9f\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0bc8 \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd.",
+      "\u0ba4\u0bbe\u0bb5\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bc7\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bc0\u0bb0\u0bcd \u0baa\u0bbe\u0baf\u0bcd\u0b9a\u0bcd\u0b9a\u0bc1\u0bb5\u0ba4\u0bc8\u0ba4\u0bcd \u0ba4\u0bb5\u0bbf\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1, \u0bae\u0ba3\u0bcd\u0ba3\u0bbf\u0ba9\u0bcd \u0b85\u0b9f\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0ba8\u0bc0\u0bb0\u0bcd \u0baa\u0bbe\u0baf\u0bcd\u0b9a\u0bcd\u0b9a\u0bb5\u0bc1\u0bae\u0bcd.",
+      "\u0ba8\u0bcb\u0baf\u0bc8\u0b95\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0ba4\u0bbe\u0bae\u0bbf\u0bb0\u0bae\u0bcd \u0b9a\u0bbe\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4 \u0baa\u0bc2\u0b9e\u0bcd\u0b9a\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0bb2\u0bcd\u0bb2\u0bbf\u0b95\u0bb3\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0baa\u0bbf\u0bb1 \u0b85\u0b99\u0bcd\u0b95\u0bc0\u0b95\u0bb0\u0bbf\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0baa\u0bc2\u0b9e\u0bcd\u0b9a\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0bb2\u0bcd\u0bb2\u0bbf\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bb5\u0bc1\u0bae\u0bcd.",
+      "\u0ba4\u0bbe\u0bb5\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b86\u0bb0\u0bcb\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0bae\u0bbe\u0b95 \u0bb5\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0b8a\u0b9f\u0bcd\u0b9f\u0b9a\u0bcd\u0b9a\u0ba4\u0bcd\u0ba4\u0bc1 \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0baa\u0bb0\u0bbe\u0bae\u0bb0\u0bbf\u0baa\u0bcd\u0baa\u0bc1 \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+    ],
+    "customer": {
+      "name": "test",
+      "phone": "9342072613",
+      "email": "22cs019@drngpit.ac.in",
+      "address": "etst",
+      "pincode": "123"
+    },
+    "payment": "upi",
+    "subtotal": "\u20b91250",
+    "tax": "\u20b9225",
+    "total": "\u20b91525",
+    "status": "confirmed",
+    "timestamp": "2025-12-19T15:41:59.325Z",
+    "user": "tester "
+  },
+  {
+    "id": "ORD1767531196240",
+    "disease": "Blossom End Rot",
+    "remedies": [
+      "Ensure consistent, deep watering, especially during dry periods and fruit development.",
+      "Apply mulch around the base of plants to help maintain even soil moisture and temperature.",
+      "Avoid excessive nitrogen fertilization, which can promote leafy growth over fruit development.",
+      "If soil calcium is genuinely low, amend the soil with gypsum or bone meal (a soil test can confirm).",
+      "Minimize root disturbance during weeding or cultivation to protect the plant's ability to absorb water and nutrients."
+    ],
+    "customer": {
+      "name": "Arjun",
+      "phone": "9876543210",
+      "email": "22cs009@drngpit.ac.in",
+      "address": "eofneofnaealnlnfasn",
+      "pincode": "638002"
+    },
+    "payment": "cod",
+    "subtotal": "\u20b91250",
+    "tax": "\u20b9225",
+    "total": "\u20b91525",
+    "status": "confirmed",
+    "timestamp": "2026-01-04T12:53:16.241Z",
+    "user": "Arjun"
+  },
+  {
+    "id": "ORD1772519301834",
+    "disease": "Blossom End Rot",
+    "remedies": [
+      "Ensure consistent watering, especially during fruit development, to maintain even soil moisture.",
+      "Apply mulch around plants to help retain soil moisture and regulate soil temperature.",
+      "Avoid over-fertilizing with high-nitrogen fertilizers, which can promote leafy growth over fruit development and nutrient uptake.",
+      "If soil calcium is genuinely low (confirmed by a soil test), amend the soil with calcium-rich materials like bone meal or gypsum before planting.",
+      "Maintain proper soil pH (6.0-7.0) to ensure optimal nutrient absorption by the plant."
+    ],
+    "customer": {
+      "name": "ARJUNKARTHIK S V",
+      "phone": "9342072613",
+      "email": "22ee002@kpriet.ac.in",
+      "address": "dvdvv",
+      "pincode": "5451"
+    },
+    "payment": "cod",
+    "subtotal": "\u20b91250",
+    "tax": "\u20b9225",
+    "total": "\u20b91525",
+    "status": "confirmed",
+    "timestamp": "2026-03-03T06:28:21.834Z",
+    "user": "Arjun"
+  }
+]
